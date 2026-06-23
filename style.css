@@ -1,0 +1,185 @@
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+        
+        body {
+            background-color: black;
+        }
+        
+        .nav {
+            background-color: indigo;
+            color: white;
+            padding: 15px;
+        }
+        
+        li,
+        ul,
+        h1 {
+            display: inline;
+        }
+        
+        ul {
+            margin-left: 60%;
+        }
+        
+        li,
+        a {
+            color: aquamarine;
+            cursor: pointer;
+        }
+        
+        li:hover {
+            color: white;
+        }
+        
+        .one {
+            display: block;
+        }
+        
+        .search {
+            text-align: center;
+            padding: 50px;
+            text-align: center;
+            margin-bottom: -2%;
+        }
+        
+        .one {
+            color: white;
+            padding: 1%;
+        }
+        
+        .img1 {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 2%;
+            border-width: 1px;
+            border-color: white;
+            border-style: solid;
+        }
+        
+        .img2 {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 2%;
+            border-width: 1px;
+            border-color: white;
+            border-style: solid;
+            margin-top: 2%;
+        }
+        
+        .Details {
+            display: inline;
+        }
+        
+        .Contact {
+            background-color: indigo;
+            text-align: center;
+            color: white;
+            padding: 2%;
+            border-width: 1px;
+            border-color: white;
+            border-style: solid;
+            margin-top: 2%;
+            margin-bottom: 2%;
+        }
+        
+        .sone {
+            text-align: center;
+            background-color: blue;
+            color: white;
+            border-color: white;
+            border-width: 2px;
+            border-style: solid;
+            display: inline-block;
+            width: 400px;
+            margin: 3%;
+        }
+        
+        .stwo {
+            text-align: center;
+            background-color: blue;
+            color: white;
+            border-color: white;
+            border-width: 2px;
+            border-style: solid;
+            display: inline-block;
+            width: 360px;
+            margin: 3%;
+        }
+        
+        .sthree {
+            text-align: center;
+            background-color: blue;
+            color: white;
+            border-color: white;
+            border-width: 2px;
+            border-style: solid;
+            display: inline-block;
+            width: 420px;
+            margin: 3%;
+        }
+        
+        .oneContact {
+            background-color: indigo;
+            text-align: center;
+            color: white;
+            padding: 2%;
+            border-width: 1px;
+            border-color: white;
+            border-style: dotted;
+            margin-top: 7%;
+        }
+        
+        .reg {
+            text-align: center;
+            background-color: blue;
+            display: inline;
+            background-color: blue;
+        }
+        
+        .title {
+            text-align: center;
+            display: inline-block;
+            width: 200px;
+            margin: 2%;
+            margin-left: 48%;
+            background-color: blue;
+            color: white;
+        }
+        
+        .rf {
+            background-color: aqua;
+            border-color: black;
+            border-width: 1px;
+            border-style: solid;
+            width: 700px;
+            margin-left: 25%;
+            padding-left: 4%;
+        }
+        
+        .n {
+            display: block;
+        }
+        
+        .o {
+            width: 40%;
+            padding: 5px;
+            margin: 2%;
+        }
+        
+        .SEL {
+            margin-top: 2%;
+        }
+        
+        .about {
+            text-align: center;
+            display: inline-block;
+            width: 100px;
+            margin-left: 46%;
+            background-color: rgb(191, 0, 255);
+            color: white;
+            margin-bottom: 1%;
+        }
